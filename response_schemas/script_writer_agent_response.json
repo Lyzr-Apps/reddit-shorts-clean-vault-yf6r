@@ -1,0 +1,32 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "6993149ab3c66312fa478bda",
+  "description": "Transforms the selected Reddit post into a complete YouTube Shorts production script including TTS narration text, text overlay timings, background footage direction, music/SFX cues, and hook/CTA placement",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "narration_script": "string",
+      "text_overlays": "string",
+      "background_footage": "string",
+      "music_suggestions": "string",
+      "hook_text": "string",
+      "cta_text": "string",
+      "total_duration": "string",
+      "production_notes": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "narration_script": "Full TTS narration text with timing markers",
+      "text_overlays": "JSON string of overlay sequence with text, start_time, end_time for each",
+      "background_footage": "Per-segment background footage direction",
+      "music_suggestions": "Music track and SFX recommendations with timestamps",
+      "hook_text": "Opening hook line first 2 seconds",
+      "cta_text": "Closing call-to-action text",
+      "total_duration": "Estimated total duration of the Short",
+      "production_notes": "Additional production tips and notes"
+    }
+  }
+}

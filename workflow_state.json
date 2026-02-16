@@ -1,0 +1,37 @@
+{
+  "agents": [
+    {
+      "node_id": "reddit_scout",
+      "agent_id": "6993149a1642f60bc6632804",
+      "agent_name": "Reddit Content Scout Agent",
+      "agent_type": "sub_agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "response_schema_file": "response_schemas/reddit_content_scout_agent_response.json"
+    },
+    {
+      "node_id": "script_writer",
+      "agent_id": "6993149ab3c66312fa478bda",
+      "agent_name": "Script Writer Agent",
+      "agent_type": "sub_agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "response_schema_file": "response_schemas/script_writer_agent_response.json"
+    },
+    {
+      "node_id": "manager_agent",
+      "agent_id": "699314b1cb2b470c78df002e",
+      "agent_name": "Shorts Production Manager",
+      "agent_type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6993149a1642f60bc6632804",
+        "6993149ab3c66312fa478bda"
+      ],
+      "response_schema_file": "response_schemas/shorts_production_manager_response.json"
+    }
+  ],
+  "primary_agent_id": "699314b1cb2b470c78df002e",
+  "created_at": "2026-02-16"
+}

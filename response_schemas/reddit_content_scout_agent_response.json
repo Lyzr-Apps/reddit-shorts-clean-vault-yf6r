@@ -1,0 +1,32 @@
+{
+  "agent_name": "Reddit Content Scout Agent",
+  "agent_id": "6993149a1642f60bc6632804",
+  "description": "Searches Reddit for trending, viral text posts matching the user's subreddit/topic, evaluates engagement metrics, and selects the highest-potential story",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "post_title": "string",
+      "subreddit": "string",
+      "upvotes": "string",
+      "comments": "string",
+      "post_url": "string",
+      "post_content": "string",
+      "selection_reason": "string",
+      "viral_score": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "post_title": "Title of the selected Reddit post",
+      "subreddit": "Source subreddit name",
+      "upvotes": "Estimated upvote count",
+      "comments": "Estimated comment count",
+      "post_url": "Link to the Reddit post",
+      "post_content": "Full text content of the post",
+      "selection_reason": "Why this post was chosen",
+      "viral_score": "Rating of viral potential 1-10 with brief explanation"
+    }
+  }
+}

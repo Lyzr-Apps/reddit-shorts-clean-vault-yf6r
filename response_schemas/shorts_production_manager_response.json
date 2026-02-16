@@ -1,0 +1,48 @@
+{
+  "agent_name": "Shorts Production Manager",
+  "agent_id": "699314b1cb2b470c78df002e",
+  "description": "Coordinates the Reddit content discovery and script generation workflow, routes user preferences to sub-agents, and aggregates the final production script package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "post_title": "string",
+      "subreddit": "string",
+      "upvotes": "string",
+      "comments": "string",
+      "post_url": "string",
+      "post_content": "string",
+      "selection_reason": "string",
+      "viral_score": "string",
+      "narration_script": "string",
+      "text_overlays": "string",
+      "background_footage": "string",
+      "music_suggestions": "string",
+      "hook_text": "string",
+      "cta_text": "string",
+      "total_duration": "string",
+      "production_notes": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "post_title": "Title of the selected Reddit post",
+      "subreddit": "Source subreddit",
+      "upvotes": "Engagement stats - upvotes",
+      "comments": "Engagement stats - comments",
+      "post_url": "Link to original post",
+      "post_content": "Original post text",
+      "selection_reason": "Why this post was selected",
+      "viral_score": "Viral potential rating",
+      "narration_script": "Complete TTS narration with timing",
+      "text_overlays": "Text overlay sequence with timestamps",
+      "background_footage": "Background footage direction per segment",
+      "music_suggestions": "Music and SFX recommendations",
+      "hook_text": "Opening hook line",
+      "cta_text": "Closing CTA text",
+      "total_duration": "Estimated Short duration",
+      "production_notes": "Additional production tips"
+    }
+  }
+}

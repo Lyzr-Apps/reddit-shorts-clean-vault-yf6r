@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Shorts Production Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699314b1cb2b470c78df002e"
+    },
+    {
+      "id": "reddit_scout",
+      "type": "Agent",
+      "label": "Reddit Content Scout Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6993149a1642f60bc6632804"
+    },
+    {
+      "id": "script_writer",
+      "type": "Agent",
+      "label": "Script Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6993149ab3c66312fa478bda"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Production Script Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "reddit_scout"
+    },
+    {
+      "source": "manager_agent",
+      "target": "script_writer"
+    },
+    {
+      "source": "reddit_scout",
+      "target": "output_node"
+    },
+    {
+      "source": "script_writer",
+      "target": "output_node"
+    }
+  ]
+}
